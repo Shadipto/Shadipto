@@ -1,125 +1,90 @@
-<!-- Header Typing Animation -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Shadipto+Pranto+%F0%9F%91%8B;CS+Student+%7C+Problem+Solver;Code.+Debug.+Repeat." alt="Typing SVG" />
-</div>
+<!-- Animated header: an 8-bit Fibonacci counter, after my Digital Logic project -->
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Shadipto Pranto: CSE student at AIUB, working toward chip design for machine learning" />
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://shadipto.vercel.app">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/shadipto-pranto-a10427354">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="mailto:shadipto.pranto@gmail.com">Email</a>
+</p>
 
-```bash
-┌──(shadipto㉿universe)-[~]
-└─$ whoami
+I’m a 10th-semester Computer Science and Engineering student who likes knowing what happens underneath the code. My goal is to become a chip design engineer, and my long-term research interest is FPGA accelerators for deep learning inference.
 
-  > Name       : Shadipto Pranto
-  > Role       : BSc CSE Student — 3rd Year @ AIUB
-  > University : American International University-Bangladesh
-  > Status     : Building. Learning. Growing. 🚀
-  > Focus      : Software Engineering & Algorithms
-  > Mode       : Open to internships & collabs ✅
+**Open to internships** in VLSI first, and in machine learning or software too.
+
+## My stack, from silicon to models
+
+<!-- Mermaid diagrams render natively on GitHub -->
+```mermaid
+flowchart LR
+    A["Transistors<br/>Cadence Virtuoso"] --> B["Logic<br/>Discrete ICs, Multisim"]
+    B --> C["Microcontrollers<br/>AVR, Arduino"]
+    C --> D["Software<br/>C++, Java, C#, Python"]
+    D --> E["Models<br/>NLP, computer vision"]
+    E -. "where I’m heading:<br/>FPGA inference" .-> B
 ```
 
----
+## Things I’ve built
 
-## ⚡ Daily Terminal Life
+**Hardware**
 
-```bash
-┌──(shadipto㉿universe)-[~]
-└─$ cat daily_routine.sh
+| Project | What it is |
+|---|---|
+| **8-bit Fibonacci generator** | Discrete logic ICs with a binary-to-BCD converter and 7-segment display. The counter above is a nod to it. |
+| **CMOS design** | Schematic, simulation, layout, DRC and LVS work in Cadence Virtuoso. |
+| **Embedded sensing** | Arduino Uno system using PIR motion and other sensors. |
 
-  06:00  ☕  Boot up (coffee required)
-  08:00  📚  Attend lectures @ AIUB
-  12:00  💻  Write code, break things
-  14:00  🐛  Debug the things I broke
-  17:00  🔁  git add . && git commit -m "fix: finally"
-  20:00  📖  Read docs / watch tutorials
-  23:00  🚀  git push && sleep
-```
+**Software**
 
-```bash
-┌──(shadipto㉿universe)-[~]
-└─$ git log --oneline --graph
+| Project | What it is | Built with |
+|---|---|---|
+| **PixelHop** | A 2D platformer game with graphics and sound | C++, OpenGL, GLUT, OpenAL |
+| [**Silicon Source**](https://github.com/Shadipto/OOP2-Project-Silicon-Source) | Object-oriented programming course project | C# |
+| [**Library Management System**](https://github.com/Shadipto/Library-Management-System) | Desktop app with a graphical interface | Java |
+| **Online Car Rent** | MVC web app with a database | PHP, JavaScript |
 
-  * a3f9d1c  ✨ feat: learned something new today
-  * b2c8e4a  🐛 fix: that one bug from yesterday
-  * c1d7f3b  📝 docs: updated README (again)
-  * d0e6a2c  🔥 chore: deleted unused code (RIP)
-  * e9f5b1d  🚀 init: another side project begins
-```
+**Research**
 
----
+| Work | Question it asks |
+|---|---|
+| **MedSentiX** | Can a hybrid BioBERT-BiLSTM model read drug reviews aspect by aspect, and explain its answers? |
+| **CVE to CWE classification** | How well do classical NLP methods sort vulnerability reports once data leakage is controlled? (team project) |
 
-## 🛠️ Tech Arsenal
+## Toolbox
 
-```bash
-┌──(shadipto㉿universe)-[~]
-└─$ ls ~/skills/languages/
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Arduino_C-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino C" />
+  <br/>
+  <img src="https://img.shields.io/badge/Cadence-B30000?style=for-the-badge" alt="Cadence" />
+  <img src="https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge" alt="Proteus" />
+  <img src="https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
+</p>
 
-  C++           ███████████░░░  Proficient
-  Python        ███████████░░░  Proficient
-  Java          ████████░░░░░░  Comfortable
-  C#            ████████░░░░░░  Comfortable
-  JavaScript    ███████░░░░░░░  Learning
-  SQL           ███████░░░░░░░  Comfortable
-  MATLAB        ██████░░░░░░░░  Familiar
-```
+## Milestones
 
-<div align="center">
+- Dean’s Award for academic excellence at AIUB, three times
+- Cisco IT Essentials certification (2024)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+## On GitHub
 
-</div>
+<!-- GitHub Stats Extended is the maintained successor of github-readme-stats -->
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Shadipto&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shadipto&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+</p>
 
----
-
-## 📊 GitHub at a Glance
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shadipto&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shadipto&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Shadipto&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## 📬 Connect With Me
-
-```bash
-┌──(shadipto㉿universe)-[~]
-└─$ cat contact.txt
-
-  📧  Email     :  shadipto.pranto@gmail.com
-  🌐  Portfolio :  shadipto.vercel.app
-  🐙  GitHub    :  github.com/Shadipto
-```
-
-<div align="center">
-  <a href="mailto:shadipto.pranto@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://shadipto.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://github.com/Shadipto"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
----
-
-<div align="center">
-
-```bash
-┌──(shadipto㉿universe)-[~]
-└─$ echo "Thanks for visiting! Don't forget to ⭐ something."
-
-  Thanks for visiting! Don't forget to ⭐ something.
-
-┌──(shadipto㉿universe)-[~]
-└─$ █
-```
-
-![Profile Views](https://komarev.com/ghpvc/?username=Shadipto&color=00f7ff&style=flat-square&label=Profile+Views)
-
-</div>
+<!-- Created by .github/workflows/snake.yml -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shadipto/Shadipto/output/snake.svg" width="100%" alt="Snake animation over my contribution graph" />
+</p>

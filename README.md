@@ -4,9 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://shadipto.vercel.app">Portfolio</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/shadipto-pranto-a10427354">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:shadipto.pranto@gmail.com">Email</a>
+  <a href="https://shadipto.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/shadipto-pranto-a10427354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shadipto.pranto@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 I’m a 10th-semester Computer Science and Engineering student who likes knowing what happens underneath the code. My goal is to become a chip design engineer, and my long-term research interest is FPGA accelerators for deep learning inference.
@@ -15,36 +15,21 @@ I’m a 10th-semester Computer Science and Engineering student who likes knowing
 
 ## My stack, from silicon to models
 
-<!-- Mermaid diagrams render natively on GitHub -->
-```mermaid
-flowchart LR
-    A["Transistors<br/>Cadence Virtuoso"] --> B["Logic<br/>Discrete ICs, Multisim"]
-    B --> C["Microcontrollers<br/>AVR, Arduino"]
-    C --> D["Software<br/>C++, Java, C#, Python"]
-    D --> E["Models<br/>NLP, computer vision"]
-    E -. "where I’m heading:<br/>FPGA inference" .-> B
-```
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Layered chip diagram: transistors, logic, microcontrollers, software, models" /></p>
 
 ## Things I’ve built
 
-**Hardware**
+<!-- Cards with a repo are clickable -->
+<p align="center">
+  <a href="https://github.com/Shadipto/PixelHop"><img src="./assets/pixelhop.svg" width="49%" alt="PixelHop" /></a>
+  <a href="https://github.com/Shadipto/online-car-rent"><img src="./assets/car-rent.svg" width="49%" alt="Online Car Rent" /></a>
+  <a href="https://github.com/Shadipto/OOP2-Project-Silicon-Source"><img src="./assets/silicon-source.svg" width="49%" alt="Silicon Source" /></a>
+  <a href="https://github.com/Shadipto/Library-Management-System"><img src="./assets/library.svg" width="49%" alt="Library Management System" /></a>
+  <img src="./assets/fibonacci.svg" width="49%" alt="8-bit Fibonacci generator" />
+  <img src="./assets/cmos.svg" width="49%" alt="CMOS design" />
+</p>
 
-| Project | What it is |
-|---|---|
-| **8-bit Fibonacci generator** | Discrete logic ICs with a binary-to-BCD converter and 7-segment display. The counter above is a nod to it. |
-| **CMOS design** | Schematic, simulation, layout, DRC and LVS work in Cadence Virtuoso. |
-| **Embedded sensing** | Arduino Uno system using PIR motion and other sensors. |
-
-**Software**
-
-| Project | What it is | Built with |
-|---|---|---|
-| **PixelHop** | A 2D platformer game with graphics and sound | C++, OpenGL, GLUT, OpenAL |
-| [**Silicon Source**](https://github.com/Shadipto/OOP2-Project-Silicon-Source) | Object-oriented programming course project | C# |
-| [**Library Management System**](https://github.com/Shadipto/Library-Management-System) | Desktop app with a graphical interface | Java |
-| **Online Car Rent** | MVC web app with a database | PHP, JavaScript |
-
-**Research**
+## Research
 
 | Work | Question it asks |
 |---|---|

@@ -31,9 +31,9 @@ I’m a 10th-semester Computer Science and Engineering student who likes knowing
 
 ## Research
 
-| Work | Question it asks |
-|---|---|
-| **MedSentiX** | Can a hybrid BioBERT-BiLSTM model read drug reviews aspect by aspect, and explain its answers? |
+| Work                          | Question it asks                                                                                             |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| **MedSentiX**                 | Can a hybrid BioBERT-BiLSTM model read drug reviews aspect by aspect, and explain its answers?               |
 | **CVE to CWE classification** | How well do classical NLP methods sort vulnerability reports once data leakage is controlled? (team project) |
 
 ## Toolbox
@@ -67,6 +67,8 @@ I’m a 10th-semester Computer Science and Engineering student who likes knowing
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Shadipto&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shadipto&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+  <!-- hide_rank=true removes the letter grade and its ring -->
+  <img src="https://github-stats-extended.vercel.app/api?username=Shadipto&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" height="170" alt="GitHub statistics" />
 </p>
 
 <!-- Created by .github/workflows/snake.yml -->
